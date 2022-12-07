@@ -1,0 +1,3 @@
+The configuration settings are typically accessed using the Properties class/namespace as follows:
+
+{{{string myFolder = Properties.Settings.Default.FolderToUse;}}}
