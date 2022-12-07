@@ -1,6 +1,6 @@
 The configuration settings are typically accessed using the Properties class/namespace as follows:
 
-[[[code lang=c#|string myFolder = Properties.Settings.Default.FolderToUse;]]]
+{{{code lang=c#|string myFolder = Properties.Settings.Default.FolderToUse;}}}
 Where the 'FolderToUse' is the property setting specified in the Settings file.
 
 However, these settings can only be accessed in the entry assembly.
